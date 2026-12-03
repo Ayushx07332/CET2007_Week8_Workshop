@@ -4,25 +4,25 @@ namespace CET2007_Week8_Workshop
 {
     /// <summary>
     /// Represents a patient in the triage system.
-    /// <summary>
+    /// </summary>
     public class Patient : IComparable<Patient>
     {
         /// <summary>
         /// Unique patient ID.
-        /// <summary>
+        /// </summary>
         public int Id { get; }
         /// <summary>
         /// Patient name.
-        /// <summary>
+        /// </summary>
         public string Name { get; }
         /// <summary>
         /// Severity from 1  to 5.
-        /// <summary>
+        /// </summary>
         public int Severity { get; }
 
         /// <summary>
         /// Creates a new patient.
-        /// <summary>
+        /// </summary>
         public Patient(int id, string name, int severity)
         {
             Id = id; Name = name; Severity = severity;
@@ -30,7 +30,7 @@ namespace CET2007_Week8_Workshop
 
         /// <summary>
         /// Returns the patient as readable text.
-        /// <summary>
+        /// </summary>
         public override string ToString()
         {
             return $"ID: {Id}, Name: {Name}, Severity: {Severity}";
@@ -38,7 +38,7 @@ namespace CET2007_Week8_Workshop
 
         /// <summary>
         /// Compares patients by Name, ignoring case.
-        /// <summary>
+        /// </summary>
         public int CompareTo(Patient other)
         {
             if (other == null) return 1;
